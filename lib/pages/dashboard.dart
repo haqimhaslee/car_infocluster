@@ -175,9 +175,9 @@ class _DashboardPageState extends State<DashboardPage>
                                           Icons.ac_unit_rounded,
                                           color: const Color.fromARGB(
                                             255,
-                                            34,
-                                            85,
-                                            255,
+                                            01,
+                                            126,
+                                            252,
                                           ),
                                           size: 20,
                                         ),
@@ -331,9 +331,10 @@ class CenterInfoPanel extends StatelessWidget {
           ),
           Divider(),
           Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [Text("TRIP B"), Text("  5.6km")],
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            children: [Icon(Icons.local_parking, color: Colors.amber)],
           ),
+          SizedBox(height: 10),
         ],
       ),
     );
